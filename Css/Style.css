@@ -1,0 +1,133 @@
+
+/* Light Theme Colours */
+
+:root {
+  --bg-page: #F9F6F0;
+  --bg-card: #FDFBF7;
+  --bg-nav: rgba(249, 246, 240, 0.88);
+  --text-main: #1F1D1A;
+  --text-muted: #6E6A63;
+  --primary: #2C2723;
+  --primary-hover: #453E38;
+  --btn-text: #F9F6F0;
+  --border-light: rgba(31, 29, 26, 0.12);
+  --card-shadow: 0 12px 32px -8px rgba(31, 29, 26, 0.06);
+  --btn-outline-bg: transparent;
+  --glass-blur: blur(14px);
+}
+
+/* Dark Theme Colours */
+
+body.dark-mode {
+  --bg-page: #121211;
+  --bg-card: rgba(28, 27, 25, 0.72);
+  --bg-nav: rgba(18, 18, 17, 0.85);
+  --text-main: #F4F2ED;
+  --text-muted: #9E9B93;
+  --primary: #D4C5B0;
+  --primary-hover: #E3D6C3;
+  --btn-text: #121211;
+  --border-light: rgba(244, 242, 237, 0.12);
+  --card-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+  --btn-outline-bg: transparent;
+  --glass-blur: blur(18px);
+}
+
+/* Universal css tag */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 .logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.6;
+}
+
+/* Navigation Bar */
+
+.navbar {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 22px 32px;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-nav);
+  backdrop-filter: var(--glass-blur);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-main);
+  text-decoration: none;
+  letter-spacing: 1.5px;
+}
+
+.logo span {
+  font-weight: 400;
+  margin-left: 2px;
+  opacity: 0.75px;
+}
+
+.nav-lists {
+  display: flex;
+  list-style: none;
+  gap: 36px;
+}
+
+.nav-lists a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.mode-btn {
+  background: transparent;
+  border: 1px solid var(--border-light);
+  color: var(--text-main);
+  width: 38px;
+  height: 38px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn {
+  background-color: var(--primary);
+  color: var(--btn-text);
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  text-decoration: none;
+  border: 1px solid var(--primary);
+  display: inline-block;
+}
