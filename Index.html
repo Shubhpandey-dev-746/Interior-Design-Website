@@ -1,82 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LIVE SPACE - Home Interior Design</title>
-    <link rel="stylesheet" href="Css/Style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIVE SPACE — Home Interior Design</title>
+  <link rel="stylesheet" href="Css/Style.css" />
 </head>
 <body>
-    <nav class="navbar">
-        <a href="#" class="logo">LIVE<span>SPACE</span></a>
-        <ul class="nav-lists">
-            <li><a href="#" class="active">Home</a></li>
-            <li><a href="#">Projects</a></li>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">Estimator</a></li>
-        </ul>
-        <div class="nav-btn">
-            <button class="mode-btn">
-                <i></i>
-            </button>
-            <a href="#" class="btn">Free Quote</a>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">LIVE<span>SPACE</span></a>
+    <ul class="nav-lists">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="estimator.html">Estimator</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="mode-btn" id="modeBtn" onclick="changeTheme()" title="Toggle Theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <a href="consult.html" class="btn">Free Quote</a>
+    </div>
+  </nav>
+
+     <main class="container">
+
+    <section class="hero">
+      <span class="tag">BESPOKE INTERIOR ARCHITECTURE • INDORE</span>
+      <h1>Homes Designed Around<br><em>Your Lifestyle</em></h1>
+      <p class="subtitle">
+        Elevating everyday living with personalized interiors delivered on time. 
+        Experience a seamless journey from concept to reality.
+      </p>
+      <div class="hero-buttons">
+        <a href="consult.html" class="btn">Book a Free Consultation</a>
+        <a href="projects.html" class="btn-outline">Explore Projects</a>
+      </div>
+
+      <div class="hero-showcase">
+        <img src="assets/living_room.jpg" alt="Luxury Living Room Interior" />
+        <div class="showcase-caption">
+          <span>FEATURED RESIDENCE</span>
+          <p>The Limestone Villa — Vijay Nagar, Indore</p>
         </div>
-    </nav>
+      </div>
+    </section>
 
-    <main class="container">
-        <section class="title-box">
-            <span class="tag">BESPOKE INTERIOR ARCHITECTURE • INDORE</span>
-            <h1>Homes Designed Around<em>Your Lifestyle</em></h1>
-            <p class="subtitle"> Elevating everyday living with personalized interiors delivered on time. Experience a seamless journey from concept to reality.</p>
-            <div class="title-box-btn">
-                <a href="#" class="btn">Book a Free Consultation</a>
-                <a href="#" class="btn-outline">Explore Projects</a>
-            </div>
+    <section class="trust-grid">
+      <div class="trust-card">
+        <div class="trust-header">
+          <div class="trust-icon"><i class="fa-regular fa-calendar-check"></i></div>
+          <div>
+            <h3>45-Day</h3>
+            <span class="trust-label">GUARANTEED DELIVERY</span>
+          </div>
+        </div>
+        <p>Swift and precise completion of your dream project within a guaranteed timeline.</p>
+      </div>
 
-            <!-- ShowCase Image-->
-            <div class="showcase-design">
-                <img src="Assets/living_room.jpg" alt="">
-                <div class="showcase-caption">
-                    <span>FEATURED RESIDENCE</span>
-                    <p>The Limestone Villa — Vijay Nagar, Indore</p>
-                </div>
-            </div>
-        </section>
+      <div class="trust-card">
+        <div class="trust-header">
+          <div class="trust-icon"><i class="fa-solid fa-house-chimney"></i></div>
+          <div>
+            <h3>150+</h3>
+            <span class="trust-label">HOMES DELIVERED</span>
+          </div>
+        </div>
+        <p>Creating beautiful living experiences for families across the most premium localities.</p>
+      </div>
 
-        <section class="trust-grid">
-          <div class="trust-card">
-            <div class="trust-header">
-              <div class="trust-icon"><i class="fa-regular fa-calendar-check"></i></div>
-              <div>
-                <h3>45-Day</h3>
-                <span class="trust-label">GUARANTEED DELIVERY</span>
-              </div>
-            </div>
-            <p>Swift and precise completion of your dream project within a guaranteed timeline.</p>
+      <div class="trust-card">
+        <div class="trust-header">
+          <div class="trust-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div>
+            <h3>10-Year</h3>
+            <span class="trust-label">STRUCTURAL WARRANTY</span>
           </div>
-    
-          <div class="trust-card">
-            <div class="trust-header">
-              <div class="trust-icon"><i class="fa-solid fa-house-chimney"></i></div>
-              <div>
-                <h3>150+</h3>
-                <span class="trust-label">HOMES DELIVERED</span>
-              </div>
+        </div>
+        <p>Peace of mind with our long-term service guarantee and structural durability.</p>
+      </div>
+    </section>
+
+    <section class="spaces-section">
+      <div class="section-header">
+        <div>
+          <span class="tag" style="margin-bottom: 6px;">CURATED PORTFOLIO</span>
+          <h2>Popular Spaces</h2>
+        </div>
+        <a href="projects.html" class="view-all">View all projects &rarr;</a>
+      </div>
+
+      <div class="spaces-grid">
+        <!-- Featured Large Card -->
+        <div class="space-card featured-space">
+          <img src="assets/kitchen_img.jpg" alt="Modular Kitchens" />
+          <div class="space-info">
+            <div>
+              <h3>Modular Kitchens</h3>
+              <p>Smart storage meets bespoke European finishes.</p>
             </div>
-            <p>Creating beautiful living experiences for families across the most premium localities.</p>
+            <a href="projects.html" class="circle-arrow"><i class="fa-solid fa-arrow-right"></i></a>
           </div>
-    
-           <div class="trust-card">
-            <div class="trust-header">
-              <div class="trust-icon"><i class="fa-solid fa-shield-halved"></i></div>
-              <div>
-                <h3>10-Year</h3>
-                <span class="trust-label">STRUCTURAL WARRANTY</span>
-              </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="space-card">
+          <img src="assets/living_room.jpg" alt="Living Room" />
+          <div class="space-info">
+            <div>
+              <h3>Living Room</h3>
+              <p>Designed for warmth, art, and hosting.</p>
             </div>
-            <p>Peace of mind with our long-term service guarantee and structural durability.</p>
+            <a href="projects.html" class="circle-arrow"><i class="fa-solid fa-arrow-right"></i></a>
           </div>
-        </section>
-    </main>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="space-card">
+          <img src="assets/bedroom.jpg" alt="Master Bedroom" />
+          <div class="space-info">
+            <div>
+              <h3>Master Bedroom</h3>
+              <p>Your private sanctuary redefined.</p>
+            </div>
+            <a href="projects.html" class="circle-arrow"><i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  
 </body>
 </html>
