@@ -1,45 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LIVE SPACE — Home Interior Design</title>
-  <link rel="stylesheet" href="Css/Style.css" />
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-  <nav class="navbar">
-    <a href="index.html" class="logo">LIVE<span>SPACE</span></a>
-    <ul class="nav-lists">
-      <li><a href="index.html" class="active">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="estimator.html">Estimator</a></li>
-    </ul>
-    <div class="nav-right">
-      <button class="mode-btn" id="modeBtn" onclick="changeTheme()" title="Toggle Theme">
-        <i class="fa-solid fa-moon"></i>
-      </button>
-      <a href="consult.html" class="btn">Free Quote</a>
-    </div>
-  </nav>
+  <div id="navbar-placeholder"></div>
 
-     <main class="container">
+  <main class="container">
 
     <section class="hero">
       <span class="tag">BESPOKE INTERIOR ARCHITECTURE • INDORE</span>
       <h1>Homes Designed Around<br><em>Your Lifestyle</em></h1>
       <p class="subtitle">
-        Elevating everyday living with personalized interiors delivered on time. 
+        Elevating everyday living with personalized interiors delivered on time.
         Experience a seamless journey from concept to reality.
       </p>
       <div class="hero-buttons">
-        <a href="consult.html" class="btn">Book a Free Consultation</a>
-        <a href="projects.html" class="btn-outline">Explore Projects</a>
+        <a href="#" class="btn">Book a Free Consultation</a>
+        <a href="#" class="btn-outline">Explore Projects</a>
       </div>
 
       <div class="hero-showcase">
-        <img src="Assets/living_room.jpg" alt="Luxury Living Room Interior" />
+        <img src="assets/living_room.jpg" alt="Luxury Living Room Interior" />
         <div class="showcase-caption">
           <span>FEATURED RESIDENCE</span>
           <p>The Limestone Villa — Vijay Nagar, Indore</p>
@@ -93,45 +81,51 @@
 
       <div class="spaces-grid">
 
-        <!-- Featured Large Card -->
+        <!-- Card 1 -->
         <div class="space-card featured-space">
-          <img src="Assets/kitchen_img.jpg" alt="Modular Kitchens" />
+          <img src="assets/kitchen_img.jpg" alt="Modular Kitchens" />
           <div class="space-info">
             <div>
               <h3>Modular Kitchens</h3>
               <p>Smart storage meets bespoke European finishes.</p>
             </div>
-            <a href="projects.html" class="circle-arrow"><i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#" class="circle-arrow"><i class="fa-solid fa-arrow-right">&nearr;</i></a>
           </div>
         </div>
 
         <!-- Card 2 -->
         <div class="space-card">
-          <img src="Assets/living_room.jpg" alt="Living Room" />
+          <img src="assets/living_room.jpg" alt="Living Room" />
           <div class="space-info">
             <div>
               <h3>Living Room</h3>
               <p>Designed for warmth, art, and hosting.</p>
             </div>
-            <a href="projects.html" class="circle-arrow"><i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#" class="circle-arrow"><i class="fa-solid fa-arrow-right">&nearr;</i></a>
           </div>
         </div>
 
         <!-- Card 3 -->
         <div class="space-card">
-          <img src="Assets/bedroom.jpg" alt="Master Bedroom" />
+          <img src="assets/bedroom.jpg" alt="Master Bedroom" />
           <div class="space-info">
             <div>
               <h3>Master Bedroom</h3>
               <p>Your private sanctuary redefined.</p>
             </div>
-            <a href="projects.html" class="circle-arrow"><i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#" class="circle-arrow"><i class="fa-solid fa-arrow-right">&nearr;</i></a>
           </div>
         </div>
       </div>
     </section>
 
   </main>
-  
+
+  <div id="footer-placeholder"></div>
+
+  <script src="js/theme.js"></script>
+  <script src="js/layout.js"></script>
+
 </body>
+
 </html>

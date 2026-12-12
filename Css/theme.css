@@ -1,0 +1,32 @@
+
+/* Light Theme */
+:root {
+  --bg-page: #F9F6F0;
+  --bg-card: #FDFBF7;
+  --bg-nav: rgba(249, 246, 240, 0.88);
+  --text-main: #1F1D1A;
+  --text-muted: #6E6A63;
+  --primary: #2C2723;
+  --primary-hover: #453E38;
+  --btn-text: #F9F6F0;
+  --border-light: rgba(31, 29, 26, 0.12);
+  --card-shadow: 0 12px 32px -8px rgba(31, 29, 26, 0.06);
+  --btn-outline-bg: transparent;
+  --glass-blur: blur(14px);
+}
+
+/* Dark Theme */
+body.dark-mode {
+  --bg-page: #121211;
+  --bg-card: rgba(28, 27, 25, 0.72);
+  --bg-nav: rgba(18, 18, 17, 0.85);
+  --text-main: #F4F2ED;
+  --text-muted: #9E9B93;
+  --primary: #D4C5B0;
+  --primary-hover: #E3D6C3;
+  --btn-text: #121211;
+  --border-light: rgba(244, 242, 237, 0.12);
+  --card-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+  --btn-outline-bg: transparent;
+  --glass-blur: blur(18px);
+}
