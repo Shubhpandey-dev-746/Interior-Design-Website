@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Architectural Studio — LIVE SPACE</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/visualizer.css" />
+</head>
+
+<body>
+
+    <div id="navbar-placeholder"></div>
+
+    <main class="visualizer-main">
+        <section class="visualizer-intro">
+            <div class="container">
+                <span class="section-label">REAL-TIME 3D ARCHITECTURAL STUDIO</span>
+                <h1 class="page-title">Custom Space <em>Configurator</em></h1>
+                <p class="page-lead">
+                    Configure full apartment layouts or individual rooms, surface patterns, unlimited custom colors,
+                    furniture modules, and studio lighting in 360°.
+                </p>
+            </div>
+        </section>
+
+        <section class="visualizer-workspace">
+            <div class="container workspace-grid">
+
+                <div class="canvas-wrapper">
+                    <div id="canvas3d"></div>
+                    <div class="canvas-hint" id="roomSpecBadge">Full 2/3 BHK Cutaway &middot; 14 &times; 18 ft</div>
+                    <div class="cam-actions">
+                        <button type="button" class="reset-cam-btn" id="topViewBtn">Top Plan</button>
+                        <button type="button" class="reset-cam-btn" id="frontViewBtn">Eye Level</button>
+                        <button type="button" class="reset-cam-btn" id="resetCamBtn">3D Reset</button>
+                    </div>
+                </div>
+
+                <aside class="controls-panel">
+
+                    <div class="control-group">
+                        <span class="control-label">01. Space &amp; Dimensions</span>
+                        <div class="lighting-btns" id="roomTypeBtns"
+                            style="grid-template-columns: repeat(2, 1fr); margin-bottom: 0.5rem;">
+                            <button class="mood-btn active" data-room="apartment">Full Home</button>
+                            <button class="mood-btn" data-room="living">Living</button>
+                            <button class="mood-btn" data-room="bedroom">Bedroom</button>
+                            <button class="mood-btn" data-room="kitchen">Kitchen</button>
+                        </div>
+                        <div class="lighting-btns" id="roomSizeBtns">
+                            <button class="mood-btn" data-size="compact">Compact</button>
+                            <button class="mood-btn active" data-size="standard">2/3 BHK</button>
+                            <button class="mood-btn" data-size="villa">Villa</button>
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <span class="control-label">02. Floor &amp; Wall Pattern</span>
+                        <div class="lighting-btns" id="floorPatternBtns"
+                            style="grid-template-columns: repeat(2, 1fr); margin-bottom: 0.45rem;">
+                            <button class="mood-btn active" data-pattern="planks">Wood Planks</button>
+                            <button class="mood-btn" data-pattern="herringbone">Herringbone</button>
+                            <button class="mood-btn" data-pattern="marble">Marble Veins</button>
+                            <button class="mood-btn" data-pattern="tiles">Stone Tiles</button>
+                        </div>
+                        <div class="lighting-btns" id="wallPatternBtns">
+                            <button class="mood-btn active" data-wallpattern="smooth">Matte Plaster</button>
+                            <button class="mood-btn" data-wallpattern="fluted">Fluted Panels</button>
+                            <button class="mood-btn" data-wallpattern="grid">Wainscoting</button>
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <span class="control-label">03. Custom Colors (Any Shade)</span>
+                        <div class="color-picker-grid">
+                            <label class="picker-item">
+                                <span>Wall</span>
+                                <input type="color" id="wallColorPicker" value="#F2ECE1" />
+                            </label>
+                            <label class="picker-item">
+                                <span>Floor</span>
+                                <input type="color" id="floorColorPicker" value="#C8A984" />
+                            </label>
+                            <label class="picker-item">
+                                <span>Furniture</span>
+                                <input type="color" id="accentColorPicker" value="#DDD5C7" />
+                            </label>
+                            <label class="picker-item">
+                                <span>Wood/Trim</span>
+                                <input type="color" id="trimColorPicker" value="#4A3525" />
+                            </label>
+                        </div>
+                        <div class="swatch-row" id="quickPalettes" style="margin-top: 0.65rem;">
+                            <button class="swatch active" data-wall="#F2ECE1" data-floor="#C8A984" data-accent="#DDD5C7"
+                                data-trim="#4A3525" title="Warm Alabaster & Oak"
+                                style="background:linear-gradient(135deg,#F2ECE1 50%,#C8A984 50%);"></button>
+                            <button class="swatch" data-wall="#2E2D2B" data-floor="#5A5854" data-accent="#8C5A3C"
+                                data-trim="#C5A880" title="Obsidian & Cognac"
+                                style="background:linear-gradient(135deg,#2E2D2B 50%,#8C5A3C 50%);"></button>
+                            <button class="swatch" data-wall="#E6ECE6" data-floor="#D9D6D0" data-accent="#4A554C"
+                                data-trim="#2C2723" title="Sage & Italian Marble"
+                                style="background:linear-gradient(135deg,#E6ECE6 50%,#4A554C 50%);"></button>
+                            <button class="swatch" data-wall="#EDE6DC" data-floor="#7A5236" data-accent="#2F3B47"
+                                data-trim="#C5A880" title="Navy Velvet & Walnut"
+                                style="background:linear-gradient(135deg,#7A5236 50%,#2F3B47 50%);"></button>
+                            <button class="swatch" data-wall="#F7F4EE" data-floor="#B8AFA3" data-accent="#9E6B55"
+                                data-trim="#383430" title="Terracotta & Limestone"
+                                style="background:linear-gradient(135deg,#F7F4EE 50%,#9E6B55 50%);"></button>
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <span class="control-label">04. Furniture &amp; Decor Modules</span>
+                        <div class="toggle-grid">
+                            <label class="check-pill"><input type="checkbox" id="modMedia" checked /> <span>Media /
+                                    Storage</span></label>
+                            <label class="check-pill"><input type="checkbox" id="modCenter" checked /> <span>Table /
+                                    Island</span></label>
+                            <label class="check-pill"><input type="checkbox" id="modRug" checked /> <span>Woven
+                                    Rug</span></label>
+                            <label class="check-pill"><input type="checkbox" id="modPlants" checked /> <span>Plants
+                                    &amp; Lamp</span></label>
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <span class="control-label">05. Studio Lighting</span>
+                        <div class="lighting-btns" id="lightBtns">
+                            <button class="mood-btn active" data-mood="daylight">Morning</button>
+                            <button class="mood-btn" data-mood="warm">Evening</button>
+                            <button class="mood-btn" data-mood="night">Night Cove</button>
+                        </div>
+                    </div>
+
+                    <div class="panel-footer">
+                        <a href="consult.html" class="btn full-btn">Request Quote for This Design &rarr;</a>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/three.min.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/3d/state.js"></script>
+    <script src="js/3d/textures.js"></script>
+    <script src="js/3d/renderer.js"></script>
+    <script src="js/3d/architechure.js"></script>
+    <script src="js/3d/furniture.js"></script>
+    <script src="js/3d/controller.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+
+</html>
