@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cost Estimator — LIVE SPACE</title>
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/estimator.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+
+    <div id="navbar-placeholder"></div>
+
+    <main class="estimator-main">
+
+        <section class="estimator-intro">
+            <div class="container">
+                <span class="section-label">BUDGET PLANNER &middot; INDORE</span>
+                <h1 class="page-title">Interior Cost <em>Estimator</em></h1>
+                <p class="page-lead">
+                    Get an instant approximate budget for your home interior based on floor area,
+                    finish tier, and rooms you want to design.
+                </p>
+            </div>
+        </section>
+
+        <section class="estimator-section">
+            <div class="container">
+                <div class="estimator-grid">
+
+                    <!-- Left: User Inputs -->
+                    <div class="estimator-card">
+                        <h2 class="card-heading">1. Property &amp; Area</h2>
+
+                        <div class="field-block">
+                            <label class="field-label">Home Configuration</label>
+                            <div class="option-pills" id="bhkOptions">
+                                <button type="button" class="pill-btn" data-bhk="1bhk" data-area="650">1 BHK</button>
+                                <button type="button" class="pill-btn active" data-bhk="2bhk" data-area="1100">2 BHK</button>
+                                <button type="button" class="pill-btn" data-bhk="3bhk" data-area="1550">3 BHK</button>
+                                <button type="button" class="pill-btn" data-bhk="villa" data-area="2400">4 BHK / Villa</button>
+                            </div>
+                        </div>
+
+                        <div class="field-block">
+                            <div class="range-header">
+                                <label class="field-label" for="areaRange">Carpet Area (sq. ft.)</label>
+                                <span class="area-badge"><span id="areaValue">1100</span> sq. ft.</span>
+                            </div>
+                            <input type="range" id="areaRange" min="400" max="4000" step="50" value="1100" />
+                            <div class="range-limits">
+                                <span>400 sq. ft.</span>
+                                <span>4,000 sq. ft.</span>
+                            </div>
+                        </div>
+
+                        <h2 class="card-heading">2. Finish Package</h2>
+                        <div class="tier-list" id="tierOptions">
+                            <label class="tier-item">
+                                <input type="radio" name="tier" value="essential" data-rate="1450" />
+                                <div class="tier-info">
+                                    <strong>Essential</strong>
+                                    <span>Clean laminate finishes, functional modular storage &amp; basic lighting</span>
+                                </div>
+                            </label>
+
+                            <label class="tier-item active">
+                                <input type="radio" name="tier" value="premium" data-rate="2100" checked />
+                                <div class="tier-info">
+                                    <strong>Premium</strong>
+                                    <span>Acrylic &amp; veneer accents, soft-close hardware &amp; false ceiling</span>
+                                </div>
+                            </label>
+
+                            <label class="tier-item">
+                                <input type="radio" name="tier" value="luxury" data-rate="3000" />
+                                <div class="tier-info">
+                                    <strong>Luxury</strong>
+                                    <span>Italian marble textures, custom joinery &amp; smart architectural lighting</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <h2 class="card-heading">3. Spaces to Include</h2>
+                        <div class="rooms-grid" id="roomOptions">
+                            <label class="room-check">
+                                <input type="checkbox" value="living" data-cost="120000" checked />
+                                <span>Living Room</span>
+                            </label>
+                            <label class="room-check">
+                                <input type="checkbox" value="kitchen" data-cost="180000" checked />
+                                <span>Modular Kitchen</span>
+                            </label>
+                            <label class="room-check">
+                                <input type="checkbox" value="bedroom" data-cost="135000" checked />
+                                <span>Master Bedroom</span>
+                            </label>
+                            <label class="room-check">
+                                <input type="checkbox" value="wardrobes" data-cost="95000" />
+                                <span>Extra Wardrobes</span>
+                            </label>
+                            <label class="room-check">
+                                <input type="checkbox" value="lighting" data-cost="70000" />
+                                <span>False Ceiling &amp; Lights</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Right: Live Estimate Summary -->
+                    <aside class="summary-card">
+                        <span class="summary-tag">APPROXIMATE ESTIMATE</span>
+                        <div class="estimate-amount" id="estimateRange">&#8377;24.5L &ndash; &#8377;29.9L</div>
+                        <p class="estimate-note">
+                            Estimated turnkey cost for <strong id="summaryBhk">2 BHK</strong>
+                            (<span id="summaryArea">1,100</span> sq. ft.) in <strong id="summaryTier">Premium</strong> finish.
+                        </p>
+
+                        <div class="breakdown-box">
+                            <div class="breakdown-row">
+                                <span>Base Interior Work</span>
+                                <span id="baseCostText">&#8377;23.10 Lakhs</span>
+                            </div>
+                            <div class="breakdown-row">
+                                <span>Selected Spaces (<span id="roomCount">3</span>)</span>
+                                <span id="roomsCostText">&#8377;4.35 Lakhs</span>
+                            </div>
+                            <div class="breakdown-row">
+                                <span>Estimated Timeline</span>
+                                <span id="timelineText">45 &ndash; 60 Days</span>
+                            </div>
+                        </div>
+
+                        <a href="consult.html" class="cta-btn">Book Free Consultation &rarr;</a>
+                        <button type="button" class="reset-btn" id="resetEstimator">Reset Selections</button>
+
+                        <p class="disclaimer">
+                            *Final pricing may vary after site measurement and material selection at our Indore studio.
+                        </p>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/layout.js"></script>
+    <script src="js/estimator.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+
+</html>
