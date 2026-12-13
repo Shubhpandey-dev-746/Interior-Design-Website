@@ -64,15 +64,6 @@ h3,
   border-color: var(--text-main);
 }
 
-.container {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 0 32px 100px;
-}
-
-/* =========================================
-    HERO SECTION
-   ========================================= */
 .hero {
   text-align: center;
   padding: 90px 20px 70px;
@@ -169,9 +160,6 @@ body.dark-mode .showcase-caption {
   margin: 2px 0 0;
 }
 
-/* =========================================
-    TRUST METRICS
-   ========================================= */
 .trust-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -226,9 +214,6 @@ body.dark-mode .showcase-caption {
   line-height: 1.6;
 }
 
-/* =========================================
-    CURATED SPACES (BENTO GRID)
-   ========================================= */
 .spaces-section {
   margin-top: 40px;
 }
@@ -356,34 +341,334 @@ body.dark-mode .showcase-caption {
   border-color: var(--primary);
 }
 
-/* =========================================
-    RESPONSIVE DESIGN
-   ========================================= */
-@media (max-width: 900px) {
-  .hero-showcase img {
-    height: 300px;
+.projects-main,
+.services-main,
+.consult-main,
+.visualizer-main {
+  padding-top: 2.5rem !important;
+}
+
+.projects-closing,
+.services-cta,
+.consult-section,
+.visualizer-workspace {
+  padding-bottom: 2.75rem !important;
+}
+
+main.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 32px 48px;
+}
+
+@media (max-width: 768px) {
+  main.container {
+    padding: 0 20px 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  main.container {
+    padding: 0 16px 24px;
+  }
+}
+
+/* Responsive behaviour */
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 24px 80px;
   }
 
-  .trust-grid,
-  .spaces-grid {
-    grid-template-columns: 1fr;
+  .hero {
+    padding: 76px 16px 56px;
+  }
+
+  .hero-showcase img {
+    height: 400px;
   }
 
   .trust-card {
-    border-right: none;
-    border-bottom: 1px solid var(--border-light);
-    padding: 28px 16px;
+    padding: 28px 22px;
+  }
+
+  .trust-header h3 {
+    font-size: 32px;
+  }
+
+  .spaces-grid {
+    grid-template-columns: 1.15fr 1fr;
+    gap: 22px;
+  }
+
+  .featured-space img {
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px 32px;
+  }
+
+  .hero {
+    padding: 56px 10px 44px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.3rem, 7vw, 3.1rem);
+    margin-bottom: 16px;
+  }
+
+  .subtitle {
+    font-size: 14.5px;
+    margin-bottom: 26px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 11px;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  .hero-buttons .btn,
+  .hero-buttons .btn-outline {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-showcase {
+    margin-top: 36px;
+    border-radius: 8px;
+  }
+
+  .hero-showcase img {
+    height: 290px;
+  }
+
+  .showcase-caption {
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    padding: 10px 14px;
+  }
+
+  .trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    border-top: none;
+    border-bottom: none;
+    margin: 12px 0 56px;
+  }
+
+  .trust-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light) !important;
+    border-radius: 8px;
+    padding: 20px 18px;
+    box-shadow: var(--card-shadow);
   }
 
   .trust-card:last-child {
-    border-bottom: none;
+    grid-column: span 2;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .trust-header h3 {
+    font-size: 28px;
+  }
+
+  .trust-card p {
+    font-size: 13px;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    margin-bottom: 26px;
+    padding-bottom: 18px;
+  }
+
+  .section-header h2 {
+    font-size: 30px;
+  }
+
+  .view-all {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid var(--border-light);
+    border-radius: 999px;
+    font-size: 12px;
+    background: var(--bg-card);
+  }
+
+  .spaces-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    gap: 16px;
   }
 
   .featured-space {
+    grid-column: span 2;
     grid-row: span 1;
   }
 
   .featured-space img {
-    min-height: 260px;
+    height: 250px;
+    min-height: 0;
+  }
+
+  .spaces-grid .space-card:not(.featured-space) img {
+    height: 175px;
+  }
+
+  .space-info {
+    padding: 15px 16px;
+  }
+
+  .space-info h3 {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .container {
+    width: 100%;
+    padding: 0 16px 24px;
+  }
+
+  .hero {
+    padding: 40px 4px 32px;
+  }
+
+  .tag {
+    font-size: 9px;
+    letter-spacing: 1.8px;
+    margin-bottom: 10px;
+  }
+
+  .hero h1 {
+    font-size: 1.95rem;
+    line-height: 1.12;
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    font-size: 13.5px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+  }
+
+  .hero-buttons {
+    gap: 8px;
+    max-width: 100%;
+  }
+
+  .hero-buttons .btn,
+  .hero-buttons .btn-outline {
+    padding: 11px 16px;
+    font-size: 12.5px;
+  }
+
+  .hero-showcase {
+    margin-top: 26px;
+    border-radius: 6px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+  }
+
+  .hero-showcase img {
+    height: 195px;
+  }
+
+  .showcase-caption {
+    position: static;
+    background: transparent;
+    backdrop-filter: none;
+    border: none;
+    border-top: 1px solid var(--border-light);
+    padding: 10px 12px;
+  }
+
+  .showcase-caption span {
+    font-size: 8.5px;
+  }
+
+  .showcase-caption p {
+    font-size: 14px;
+  }
+
+  .trust-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 8px 0 42px;
+  }
+
+  .trust-card,
+  .trust-card:last-child {
+    grid-column: span 1;
+    padding: 14px 16px;
+    border-radius: 6px;
+  }
+
+  .trust-header {
+    margin-bottom: 6px;
+  }
+
+  .trust-header h3 {
+    font-size: 22px;
+    margin-bottom: 2px;
+  }
+
+  .trust-label {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .trust-card p {
+    font-size: 12.5px;
+    line-height: 1.5;
+  }
+
+  .section-header h2 {
+    font-size: 25px;
+  }
+
+  .spaces-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .featured-space {
+    grid-column: span 1;
+  }
+
+  .featured-space img,
+  .spaces-grid .space-card:not(.featured-space) img {
+    height: 185px;
+  }
+
+  .space-info {
+    padding: 13px 14px;
+  }
+
+  .space-info h3 {
+    font-size: 18px;
+  }
+
+  .space-info p {
+    font-size: 12px;
   }
 }

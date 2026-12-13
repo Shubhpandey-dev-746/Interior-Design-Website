@@ -245,17 +245,107 @@ body.dark-mode {
 }
 
 /* Responsive */
-@media (max-width: 720px) {
-    .consult-main {
-        padding-top: 7.5rem;
-    }
 
-    .form-card {
-        padding: 1.85rem 1.35rem;
-    }
+@media (max-width: 860px) {
+  .consult-main {
+    padding-top: 2.5rem;
+  }
 
-    .form-row,
-    .contact-grid {
-        grid-template-columns: 1fr;
-    }
+  .consult-intro {
+    padding: 1.85rem 0 2.25rem;
+  }
+
+  .consult-section {
+    padding: 2.75rem 0 3rem;
+  }
+
+  .form-card {
+    padding: 2rem 1.75rem;
+    margin-bottom: 2rem;
+  }
+
+  .contact-grid {
+    gap: 1rem;
+  }
+
+  .contact-card {
+    padding: 1.25rem 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .form-row,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .contact-grid {
+    gap: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .consult-main {
+    padding-top: 1.75rem;
+  }
+
+  .consult-main .container {
+    width: 92%;
+  }
+
+  .consult-intro {
+    padding: 1.5rem 0 1.85rem;
+  }
+
+  .page-title {
+    font-size: 1.95rem;
+  }
+
+  .page-lead {
+    font-size: 0.9rem;
+  }
+
+  .consult-section {
+    padding: 2rem 0 2.25rem;
+  }
+
+  .form-card {
+    padding: 1.45rem 1.15rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .input-group {
+    margin-bottom: 1.1rem;
+  }
+
+  .input-group input,
+  .input-group select,
+  .input-group textarea {
+    font-size: 16px;
+    padding: 0.75rem 0.9rem;
+  }
+
+  .submit-btn {
+    padding: 0.9rem 1.2rem;
+    font-size: 0.8rem;
+  }
+
+  .success-box {
+    font-size: 0.84rem;
+    padding: 0.85rem 1rem;
+  }
+
+  .contact-card {
+    text-align: left;
+    padding: 1.1rem 1.2rem;
+  }
+
+  .contact-tag {
+    margin-bottom: 0.3rem;
+  }
+
+  .contact-card p {
+    font-size: 1rem;
+  }
 }

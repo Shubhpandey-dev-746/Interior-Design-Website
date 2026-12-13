@@ -1,6 +1,10 @@
 document.addEventListener("DOMContentLoaded", () => {
   const parser = new DOMParser();
 
+  if (localStorage.getItem("theme") === "dark" || localStorage.getItem("livespace-theme") === "dark") {
+    document.body.classList.add("dark-mode");
+  }
+
   // Load Navbar
   const navBox = document.getElementById("navbar-placeholder");
   if (navBox) {
@@ -24,8 +28,9 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
         const btn = document.getElementById("modeBtn");
-        if (btn && document.body.classList.contains("dark-mode")) {
-          btn.textContent = "☀️";
+        if (btn) {
+          const isDark = document.body.classList.contains("dark-mode");
+          btn.textContent = isDark ? "☀️" : "🌙";
         }
       })
       .catch((err) => console.error("Navbar Error:", err));
@@ -50,8 +55,20 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
-document.querySelectorAll(".navbar .nav-lists a").forEach((link) => {
-  if (link.getAttribute("href") === currentPage) {
-    link.classList.add("active");
+document.addEventListener("click", (e) => {
+  const burger = e.target.closest("#hamburgerBtn");
+  const navLists = document.getElementById("navLists");
+  if (!navLists) return;
+
+  if (burger) {
+    const isOpen = navLists.classList.toggle("is-open");
+    burger.classList.toggle("is-open", isOpen);
+    burger.setAttribute("aria-expanded", isOpen);
+    return;
+  }
+
+  if (e.target.closest("#navLists a") || !e.target.closest(".navbar")) {
+    navLists.classList.remove("is-open");
+    document.getElementById("hamburgerBtn")?.classList.remove("is-open");
   }
 });

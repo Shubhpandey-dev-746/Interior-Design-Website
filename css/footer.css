@@ -135,3 +135,11 @@
     text-align: center;
   }
 }
+
+@media (max-width: 480px) {
+  footer,
+  .luxury-footer {
+    margin-top: 0 !important;
+    padding-top: 2rem !important;
+  }
+}

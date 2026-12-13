@@ -268,34 +268,157 @@ body {
   color: var(--btn-text);
 }
 
-/* Responsive */
+/* Responsive design */
+
 @media (max-width: 860px) {
   .services-main {
-    padding-top: 8rem;
+    padding-top: 2.5rem;
+  }
+
+  .services-intro {
+    padding: 1.85rem 0 2.25rem;
+  }
+
+  .services-section {
+    padding: 3rem 0;
+  }
+
+  .services-grid {
+    gap: 1.5rem;
+  }
+
+  .service-card {
+    padding: 1.75rem 1.5rem;
+  }
+
+  .process-section {
+    padding: 3rem 0 3.25rem;
   }
 
   .process-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2.25rem 1.5rem;
+    gap: 2rem 1.5rem;
   }
 
   .process-line {
     display: none;
   }
+
+  .services-cta {
+    padding: 2.5rem 0 2.75rem;
+  }
 }
 
 @media (max-width: 640px) {
-  .services-main {
-    padding-top: 7.25rem;
-  }
-
-  .services-grid,
-  .process-grid {
+  .services-grid {
     grid-template-columns: 1fr;
+    gap: 1.25rem;
   }
 
   .cta-box {
     flex-direction: column;
+    text-align: center;
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-main {
+    padding-top: 1.75rem;
+  }
+
+  .services-main .container {
+    width: 92%;
+  }
+
+  .services-intro {
+    padding: 1.5rem 0 1.85rem;
+  }
+
+  .page-title {
+    font-size: 1.95rem;
+  }
+
+  .page-lead {
+    font-size: 0.9rem;
+  }
+
+  .services-section {
+    padding: 2.25rem 0;
+  }
+
+  .service-card {
+    padding: 1.45rem 1.25rem;
+  }
+
+  .service-card h2 {
+    font-size: 1.25rem;
+  }
+
+  .service-card p {
+    font-size: 0.86rem;
+    margin-bottom: 1rem;
+  }
+
+  .service-points li {
+    font-size: 0.8rem;
+  }
+
+  .process-section {
+    padding: 2.25rem 0 2.5rem;
+  }
+
+  .process-header {
+    margin-bottom: 1.85rem;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+  }
+
+  .process-step {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    column-gap: 0.9rem;
+    text-align: left;
+    align-items: start;
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: 6px;
+    padding: 1rem;
+  }
+
+  .step-badge {
+    grid-row: span 2;
+    width: 38px;
+    height: 38px;
+    margin: 0;
+    font-size: 0.76rem;
+  }
+
+  .process-step h3 {
+    font-size: 1.05rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .process-step p {
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
+
+  .services-cta {
+    padding: 2rem 0 2.25rem;
+  }
+
+  .cta-actions {
+    width: 100%;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .cta-actions a {
+    width: 100%;
     text-align: center;
   }
 }

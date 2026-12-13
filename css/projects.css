@@ -246,9 +246,36 @@ body {
 
 /* Responsive */
 
-@media (max-width: 860px) {
+@media (max-width: 1024px) {
   .projects-main {
-    padding-top: 8rem;
+    padding-top: 7.5rem;
+  }
+
+  .editorial-grid {
+    gap: 2.25rem 1.5rem;
+  }
+
+  .work-item:nth-child(4n + 1) .work-media,
+  .work-item:nth-child(4n + 4) .work-media {
+    height: 270px;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-main {
+    padding-top: 6.5rem;
+  }
+
+  .projects-intro {
+    padding: 1.75rem 0 2.25rem;
+  }
+
+  .projects-gallery {
+    padding: 2.75rem 0 3.25rem;
+  }
+
+  .editorial-grid {
+    gap: 1.5rem;
   }
 
   .editorial-grid .work-item,
@@ -258,18 +285,61 @@ body {
 
   .editorial-grid .work-item .work-media,
   .editorial-grid.is-filtered .work-item .work-media {
-    height: 230px;
+    height: 215px;
   }
 
   .editorial-grid .work-item:nth-child(15),
   .editorial-grid.is-filtered .work-item.is-last-odd {
     grid-column: span 12;
   }
+
+  .editorial-grid .work-item:nth-child(15) .work-media,
+  .editorial-grid.is-filtered .work-item.is-last-odd .work-media {
+    height: 260px;
+  }
+
+  .projects-closing {
+    padding: 2.25rem 0 2.75rem;
+  }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 480px) {
   .projects-main {
-    padding-top: 7.25rem;
+    padding-top: 5.5rem;
+  }
+
+  .projects-intro {
+    padding: 1.5rem 0 1.85rem;
+  }
+
+  .page-title {
+    font-size: 2rem;
+  }
+
+  .page-lead {
+    font-size: 0.9rem;
+    margin-bottom: 1.35rem;
+  }
+
+  /* Filter tabs 2x2 grid mein fit honge taaki overflow na ho */
+  .filter-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+
+  .filter-tab {
+    padding: 0.5rem 0.65rem;
+    font-size: 0.7rem;
+    text-align: center;
+  }
+
+  .projects-gallery {
+    padding: 2rem 0 2.5rem;
+  }
+
+  .editorial-grid {
+    gap: 1.25rem;
   }
 
   .editorial-grid .work-item,
@@ -280,12 +350,31 @@ body {
   }
 
   .editorial-grid .work-item .work-media,
-  .editorial-grid.is-filtered .work-item .work-media {
-    height: 220px;
+  .editorial-grid.is-filtered .work-item .work-media,
+  .editorial-grid .work-item:nth-child(15) .work-media,
+  .editorial-grid.is-filtered .work-item.is-last-odd .work-media {
+    height: 205px;
+  }
+
+  .work-info {
+    padding: 0.95rem 1.1rem 1.05rem;
+  }
+
+  .work-head h2 {
+    font-size: 1.12rem;
+  }
+
+  .work-spec {
+    font-size: 0.8rem;
   }
 
   .closing-inner {
     flex-direction: column;
     text-align: center;
+    gap: 0.9rem;
+  }
+
+  .closing-inner p {
+    font-size: 1.25rem;
   }
 }

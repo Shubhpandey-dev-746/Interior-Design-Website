@@ -1,11 +1,12 @@
-body {
-    background-color: var(--bg-page);
-    color: var(--text-main);
+body,
+body.dark-mode {
+    background-color: var(--bg-page) !important;
+    color: var(--text-main) !important;
     transition: background-color 0.35s ease, color 0.35s ease;
 }
 
 .visualizer-main {
-    padding-top: 9.5rem;
+    padding-top: 2.5rem;
 }
 
 .visualizer-main .container {
@@ -52,21 +53,20 @@ body {
     line-height: 1.6;
 }
 
-/* Workspace Grid */
 .visualizer-workspace {
-    padding: 3rem 0 4.5rem;
+    padding: 3rem 0 3.5rem;
 }
 
 .workspace-grid {
     display: grid;
-    grid-template-columns: 1fr 330px;
+    grid-template-columns: 1fr 340px;
     gap: 2rem;
     align-items: stretch;
 }
 
 .canvas-wrapper {
     position: relative;
-    height: 520px;
+    height: 620px;
     border-radius: 6px;
     overflow: hidden;
     border: 1px solid var(--border-light);
@@ -78,6 +78,7 @@ body {
     width: 100%;
     height: 100%;
     cursor: grab;
+    touch-action: none;
 }
 
 #canvas3d:active {
@@ -92,7 +93,7 @@ body {
     font-size: 0.72rem;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    background: rgba(18, 18, 17, 0.75);
+    background: rgba(18, 18, 17, 0.78);
     color: #f4f2ed;
     border-radius: 4px;
     backdrop-filter: blur(6px);
@@ -104,7 +105,7 @@ body {
     top: 1rem;
     right: 1rem;
     display: flex;
-    gap: 0.5rem;
+    gap: 0.45rem;
 }
 
 .reset-cam-btn {
@@ -124,17 +125,16 @@ body {
     color: var(--btn-text);
 }
 
-/* Controls Sidebar */
 .controls-panel {
     background: var(--bg-card);
     border: 1px solid var(--border-light);
     border-radius: 6px;
-    padding: 1.75rem 1.5rem;
+    padding: 1.65rem 1.45rem;
     box-shadow: var(--card-shadow);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: 1.35rem;
+    gap: 1.25rem;
 }
 
 .control-label {
@@ -144,17 +144,18 @@ body {
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--text-muted);
-    margin-bottom: 0.65rem;
+    margin-bottom: 0.6rem;
 }
 
 .swatch-row {
     display: flex;
     gap: 0.65rem;
+    flex-wrap: wrap;
 }
 
 .swatch {
-    width: 34px;
-    height: 34px;
+    width: 32px;
+    height: 32px;
     border-radius: 50%;
     border: 2px solid var(--border-light);
     cursor: pointer;
@@ -191,24 +192,6 @@ body {
     background: var(--primary);
     color: var(--btn-text);
     border-color: var(--primary);
-}
-
-.full-btn {
-    display: block;
-    width: 100%;
-    text-align: center;
-}
-
-.canvas-wrapper {
-    height: 620px;
-}
-
-.cam-actions {
-    position: absolute;
-    top: 1rem;
-    right: 1rem;
-    display: flex;
-    gap: 0.45rem;
 }
 
 .color-picker-grid {
@@ -263,12 +246,114 @@ body {
     cursor: pointer;
 }
 
+.full-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
 @media (max-width: 900px) {
+    .visualizer-main {
+        padding-top: 2rem;
+    }
+
+    .visualizer-workspace {
+        padding: 2.25rem 0 2.75rem;
+    }
+
     .workspace-grid {
         grid-template-columns: 1fr;
+        gap: 1.5rem;
     }
 
     .canvas-wrapper {
-        height: 400px;
+        height: 440px;
+    }
+
+    .controls-panel {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.35rem 1.5rem;
+        padding: 1.5rem;
+    }
+
+    .panel-footer {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 480px) {
+    .visualizer-main {
+        padding-top: 1.5rem;
+    }
+
+    .visualizer-main .container {
+        width: 94%;
+    }
+
+    .visualizer-intro {
+        padding: 1.35rem 0 1.65rem;
+    }
+
+    .page-title {
+        font-size: 1.9rem;
+    }
+
+    .page-lead {
+        font-size: 0.88rem;
+    }
+
+    .visualizer-workspace {
+        padding: 1.5rem 0 2rem;
+    }
+
+    .workspace-grid {
+        gap: 1.15rem;
+    }
+
+    .canvas-wrapper {
+        height: 330px;
+        border-radius: 6px;
+    }
+
+    .cam-actions {
+        top: 0.65rem;
+        right: 0.65rem;
+        gap: 0.35rem;
+    }
+
+    .reset-cam-btn {
+        padding: 0.38rem 0.65rem;
+        font-size: 0.64rem;
+        letter-spacing: 0.06em;
+    }
+
+    .canvas-hint {
+        bottom: 0.65rem;
+        left: 0.65rem;
+        right: 0.65rem;
+        font-size: 0.64rem;
+        text-align: center;
+        padding: 0.35rem 0.6rem;
+    }
+
+    .controls-panel {
+        grid-template-columns: 1fr;
+        padding: 1.25rem 1.1rem;
+        gap: 1.15rem;
+    }
+
+    .panel-footer {
+        grid-column: span 1;
+    }
+
+    .mood-btn {
+        padding: 0.5rem 0.35rem;
+        font-size: 0.7rem;
+    }
+
+    .swatch {
+        width: 30px;
+        height: 30px;
     }
 }
