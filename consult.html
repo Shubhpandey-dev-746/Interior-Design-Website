@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Consultation — LIVE SPACE</title>
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/consult.css">
+</head>
+
+<body>
+
+    <div id="navbar-placeholder"></div>
+
+    <main class="consult-main">
+
+        <section class="consult-intro">
+            <div class="container">
+                <span class="section-label">PRIVATE CONSULTATION &middot; INDORE</span>
+                <h1 class="page-title">Start Your Home <em>Journey</em></h1>
+                <p class="page-lead">
+                    Schedule a complimentary, no-obligation design session with our principal
+                    architects at our Vijay Nagar studio or your residence.
+                </p>
+            </div>
+        </section>
+
+        <section class="consult-section">
+            <div class="container">
+                <div class="form-card">
+                    <form id="consultForm">
+
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="fullName">Full Name</label>
+                                <input type="text" id="fullName" name="fullName" autocomplete="name"
+                                    placeholder="e.g. Aarav Sharma" required />
+                            </div>
+
+                            <div class="input-group">
+                                <label for="phone">Phone / WhatsApp Number</label>
+                                <input type="tel" id="phone" name="phone" autocomplete="tel"
+                                    placeholder="+91 98765 43210" required />
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="propertyType">Property Type</label>
+                                <div class="select-wrapper">
+                                    <select id="propertyType">
+                                        <option value="1 BHK">1 BHK Apartment</option>
+                                        <option value="2 BHK" selected>2 BHK Apartment</option>
+                                        <option value="3 BHK">3 BHK Residence</option>
+                                        <option value="4 BHK / Villa">4 BHK / Independent Villa</option>
+                                        <option value="Commercial Space">Commercial / Studio Space</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="visitMode">Consultation Preference</label>
+                                <div class="select-wrapper">
+                                    <select id="visitMode">
+                                        <option value="Studio Visit" selected>Vijay Nagar Studio Visit</option>
+                                        <option value="Site Visit">On-Site Home Visit (Indore)</option>
+                                        <option value="Virtual">Virtual 3D Walkthrough Call</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="locality">Project Locality in Indore</label>
+                            <input type="text" id="locality" autocomplete="address-level2"
+                                placeholder="e.g. Vijay Nagar, Saket, Nipania, AB Road..." />
+                        </div>
+
+                        <div class="input-group">
+                            <label for="notes">Design Vision &amp; Timeline</label>
+                            <textarea id="notes" rows="4"
+                                placeholder="Tell us about your floor plan, possession date, or preferred style..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="submitBtn">Confirm Private Appointment</button>
+
+                        <div id="successMsg" class="success-box" hidden>
+                            <span class="check-badge">&#10003;</span>
+                            <span>Appointment requested. Our Indore design lead will reach out on WhatsApp within 24
+                                hours.</span>
+                        </div>
+
+                    </form>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <span class="contact-tag">INDORE STUDIO</span>
+                        <p>Scheme 54, Vijay Nagar, Indore, MP</p>
+                        <small>Mon - Sat &middot; 10:30 AM - 7:30 PM</small>
+                    </div>
+
+                    <div class="contact-card">
+                        <span class="contact-tag">DIRECT LINE / WHATSAPP</span>
+                        <p>+91 98765 43210</p>
+                        <small>Instant project inquiries</small>
+                    </div>
+
+                    <div class="contact-card">
+                        <span class="contact-tag">STUDIO DESK</span>
+                        <p>Meet@livespaceindore.in</p>
+                        <small>Share your floor plan PDF</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="js/layout.js"></script>
+    <script src="js/consult.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+
+</html>
