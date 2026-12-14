@@ -155,6 +155,10 @@
   transform: translateY(-6.5px) rotate(-45deg);
 }
 
+#login-btn {
+  display: none;
+}
+
 /* =========================================
    RESPONSIVE NAVBAR (Tablet & Mobile <= 860px)
    ========================================= */
