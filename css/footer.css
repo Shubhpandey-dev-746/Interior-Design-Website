@@ -1,7 +1,6 @@
 .luxury-footer {
   border-top: 1px solid var(--border-light, rgba(31, 29, 26, 0.12));
   background-color: var(--bg-card, #FFFFFF);
-  margin-top: 80px;
   padding: 72px 32px 32px;
   transition: background-color 0.35s ease, border-color 0.35s ease;
 }
