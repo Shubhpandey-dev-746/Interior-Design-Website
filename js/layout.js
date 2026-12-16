@@ -20,6 +20,7 @@ document.addEventListener("DOMContentLoaded", () => {
           navBox.outerHTML = navElement.outerHTML;
         }
 
+        // 1. Active link highlight
         const currentPage = window.location.pathname.split("/").pop() || "index.html";
         document.querySelectorAll(".navbar .nav-lists a").forEach((link) => {
           if (link.getAttribute("href") === currentPage) {
@@ -27,11 +28,30 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         });
 
+        // 2. Theme icon sync
         const btn = document.getElementById("modeBtn");
         if (btn) {
           const isDark = document.body.classList.contains("dark-mode");
           btn.textContent = isDark ? "☀️" : "🌙";
         }
+
+        // 3. Instant 0ms Login <-> Logout Sync (Zero Jitter!)
+        const user = JSON.parse(localStorage.getItem("livespace_user"));
+        const authBtns = document.querySelectorAll("#login-btn, .auth-nav-btn");
+        authBtns.forEach((authBtn) => {
+          if (user) {
+            authBtn.textContent = "Logout";
+            authBtn.href = "#";
+            authBtn.onclick = (e) => {
+              e.preventDefault();
+              localStorage.removeItem("livespace_user");
+              window.location.replace("index.html");
+            };
+          } else {
+            authBtn.textContent = "Login";
+            authBtn.href = "login.html";
+          }
+        });
       })
       .catch((err) => console.error("Navbar Error:", err));
   }

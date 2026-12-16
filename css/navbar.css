@@ -111,7 +111,6 @@
   background-color: var(--primary-hover, #453E38);
 }
 
-/* Desktop par mobile CTA hidden rahega */
 .navbar .mobile-only-cta {
   display: none;
 }
@@ -144,7 +143,6 @@
   transition: transform 0.3s ease, opacity 0.25s ease;
 }
 
-/* Hamburger Open (X) Animation */
 .navbar .hamburger-btn.is-open span:nth-child(1) {
   transform: translateY(6.5px) rotate(45deg);
 }
@@ -155,13 +153,8 @@
   transform: translateY(-6.5px) rotate(-45deg);
 }
 
-#login-btn {
-  display: none;
-}
+/* Responsive */
 
-/* =========================================
-   RESPONSIVE NAVBAR (Tablet & Mobile <= 860px)
-   ========================================= */
 @media (max-width: 860px) {
   .navbar {
     padding: 16px 20px;

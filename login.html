@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Studio Portal | LIVE SPACE</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/login.css">
+  <link rel="stylesheet" href="css/navbar.css">
+</head>
+<body>
+  <header class="portal-topbar">
+    <a href="index.html" class="logo">LIVE<span>SPACE</span></a>
+    <div class="topbar-actions">
+      <button class="mode-btn" id="modeBtn" onclick="changeTheme()" title="Toggle Theme">🌙</button>
+      <a href="index.html" class="back-link">&larr; Back to Studio</a>
+    </div>
+  </header>
+
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="blueprint-grid"></div>
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+  </div>
+
+  <main class="portal-wrapper">
+    <section class="portal-card">
+      <div class="studio-badge">CLIENT ARCHITECTURE PORTAL</div>
+
+      <div class="portal-tabs">
+        <button class="tab-btn active" data-tab="signin">Sign In</button>
+        <button class="tab-btn" data-tab="signup">Create Account</button>
+      </div>
+
+      <form id="signin-form" class="auth-form active">
+        <h1>Welcome Back</h1>
+        <p class="subtitle">Access your saved 3D floor plans, material palettes, and estimates.</p>
+
+        <div class="input-group">
+          <label for="login-email">Email Address</label>
+          <input type="email" id="login-email" placeholder="client@livespace.in" required />
+        </div>
+
+        <div class="input-group">
+          <label for="login-pass">Password</label>
+          <div class="pass-wrap">
+            <input type="password" id="login-pass" placeholder="Enter your password" required />
+            <button type="button" class="toggle-pass" data-target="login-pass">Show</button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary full-width">Enter Studio Portal</button>
+        <button type="button" id="demo-login" class="btn-outline full-width">Instant Demo Access</button>
+      </form>
+
+      <form id="signup-form" class="auth-form">
+        <h1>Create Account</h1>
+        <p class="subtitle">Save custom 3D room layouts and schedule private studio consultations.</p>
+
+        <div class="input-group">
+          <label for="reg-name">Full Name</label>
+          <input type="text" id="reg-name" placeholder="Aarav Sharma" required />
+        </div>
+
+        <div class="input-group">
+          <label for="reg-email">Email Address</label>
+          <input type="email" id="reg-email" placeholder="name@example.com" required />
+        </div>
+
+        <div class="input-group">
+          <label for="reg-pass">Create Password</label>
+          <div class="pass-wrap">
+            <input type="password" id="reg-pass" placeholder="Minimum 6 characters" minlength="6" required />
+            <button type="button" class="toggle-pass" data-target="reg-pass">Show</button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary full-width">Register Client Profile</button>
+      </form>
+
+      <p id="auth-message" class="auth-msg" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="js/theme.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
