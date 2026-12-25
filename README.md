@@ -47,7 +47,8 @@ Interior-Design-Website/
 │   ├── visualizer.css          # 3D Studio viewport & configurator sidebar styles
 │   ├── estimator.css           # Interior cost calculator styles
 │   ├── consult.css             # Private consultation form & contact strip styles
-│   └── login.css               # Client Portal (Sign In & Create Account) styles
+│   ├── login.css               # Client Portal (Sign In & Create Account) styles
+|   └── reviews.css             # Client reviews section to (submit reviews) share styles
 ├── js/
 │   ├── 3d/
 │   │   ├── state.js            # Central 3D room, color, pattern & module state
@@ -63,7 +64,8 @@ Interior-Design-Website/
 │   ├── projects.js             # Category filtering & lightbox preview script
 │   ├── estimator.js            # Dynamic budget estimation logic
 │   ├── consult.js              # Consultation form submission & confirmation handler
-│   └── login.js                # Client Portal auth switcher & validation script
+│   ├── login.js                # Client Portal auth switcher & validation script
+|   └── reviews.js              # It is maintain and save to reviews
 ├── index.html                  # Home page
 ├── projects.html               # 15-project curated showcase
 ├── services.html               # Studio capabilities & workflow
