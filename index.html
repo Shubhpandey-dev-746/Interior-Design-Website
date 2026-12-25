@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/consult.css">
   <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/reviews.css">
 </head>
 
 <body>
@@ -122,6 +123,48 @@
       </div>
     </section>
 
+    <section class="reviews-editorial" id="reviews" aria-labelledby="reviews-heading">
+      <div class="section-header">
+        <div>
+          <span class="tag">CLIENT NOTES</span>
+          <h2 id="reviews-heading">Verified Homeowners</h2>
+        </div>
+        <div class="reviews-actions">
+          <span class="reviews-avg" id="reviews-summary">4.8 ★ (10)</span>
+          <button type="button" class="btn-outline reviews-toggle" id="toggle-review-form" aria-expanded="false" aria-controls="review-form">
+            Write a review
+          </button>
+        </div>
+      </div>
+
+      <div class="reviews-strip" id="reviews-grid"></div>
+
+      <div class="reviews-more-wrap">
+        <button type="button" class="btn-outline reviews-more-btn" id="toggle-more-reviews" aria-expanded="false">
+          More reviews
+        </button>
+      </div>
+
+      <form class="review-drawer" id="review-form" hidden novalidate>
+        <div class="review-drawer-grid">
+          <input type="text" id="reviewer-name" placeholder="Name" maxlength="60" required />
+          <input type="text" id="reviewer-area" placeholder="Locality (e.g. Vijay Nagar)" maxlength="60" />
+          <select id="reviewer-rating" aria-label="Rating">
+            <option value="5">5 ★ — Exceptional</option>
+            <option value="4">4 ★ — Very Good</option>
+            <option value="3">3 ★ — Good</option>
+            <option value="2">2 ★ — Fair</option>
+            <option value="1">1 ★ — Needs Work</option>
+          </select>
+        </div>
+        <textarea id="reviewer-comment" rows="2" placeholder="One or two lines about your space..." maxlength="240" required></textarea>
+        <div class="review-drawer-footer">
+          <button type="submit" class="btn">Publish Note</button>
+          <span class="review-status" id="review-status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+
   </main>
 
   <div id="footer-placeholder"></div>
@@ -129,6 +172,7 @@
   <script src="js/theme.js"></script>
   <script src="js/layout.js"></script>
   <script src="js/animations.js"></script>
+  <script src="js/reviews.js"></script>
 
 </body>
 </html>
